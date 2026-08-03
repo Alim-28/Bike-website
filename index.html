@@ -172,6 +172,40 @@
 
         nav ul {
           margin-top: 15px;
+          .gallery {
+            padding: 80px 8%;
+            background: #ffffff;
+          }
+
+          .gallery h2 {
+            text-align: center;
+            font-size: 40px;
+            margin-bottom: 40px;
+            color: #111;
+          }
+
+          .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+          }
+
+          .gallery-item {
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+          }
+
+          .gallery-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: 0.4s;
+          }
+
+          .gallery-item:hover img {
+            transform: scale(1.08);
+          }
         }
       }
     </style>
@@ -275,6 +309,35 @@
             <h3>🛡 Warranty</h3>
             <p>Comprehensive warranty with nationwide support.</p>
           </div>
+        </div>
+      </div>
+    </section>
+    <section class="gallery">
+      <h2>Bike Gallery</h2>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="images/bike1.jpg" alt="Sport Bike" />
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/bike2.jpg" alt="Adventure Bike" />
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/bike3.jpg" alt="Cruiser Bike" />
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/bike4.jpg" alt="Classic Bike" />
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/bike5.jpg" alt="Street Bike" />
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/bike6.jpg" alt="Racing Bike" />
         </div>
       </div>
     </section>

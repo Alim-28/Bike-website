@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Gallery | Velocity Bikes</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
+
+      body {
+        background: #f5f5f5;
+      }
+
+      nav {
+        background: #111;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 18px 8%;
+      }
+
+      .logo {
+        font-size: 28px;
+        color: #ff3c00;
+        font-weight: bold;
+      }
+
+      nav ul {
+        display: flex;
+        list-style: none;
+      }
+
+      nav ul li {
+        margin-left: 25px;
+      }
+
+      nav ul li a {
+        color: white;
+        text-decoration: none;
+        transition: 0.3s;
+      }
+
+      nav ul li a:hover {
+        color: #ff3c00;
+      }
+
+      .hero {
+        height: 300px;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+          url("https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1600&q=80");
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .hero h1 {
+        color: white;
+        font-size: 55px;
+      }
+
+      .gallery {
+        width: 90%;
+        margin: 60px auto;
+      }
+
+      .gallery h2 {
+        text-align: center;
+        margin-bottom: 40px;
+        font-size: 40px;
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 25px;
+      }
+
+      .gallery-item {
+        overflow: hidden;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      .gallery-item img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+        transition: 0.5s;
+      }
+
+      .gallery-item:hover img {
+        transform: scale(1.1);
+      }
+
+      .caption {
+        background: white;
+        padding: 15px;
+        text-align: center;
+        font-weight: 600;
+      }
+
+      footer {
+        background: #111;
+        color: white;
+        text-align: center;
+        padding: 25px;
+        margin-top: 60px;
+      }
+
+      @media (max-width: 768px) {
+        nav {
+          flex-direction: column;
+        }
+
+        nav ul {
+          margin-top: 15px;
+        }
+
+        .hero h1 {
+          font-size: 38px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav>
+      <div class="logo">Velocity Bikes</div>
+
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="bikes.html">Bikes</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <h1>Bike Gallery</h1>
+    </section>
+
+    <section class="gallery">
+      <h2>Explore Our Collection</h2>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="images/bike1.jpg" alt="Sport Bike" />
+          <div class="caption">Sport X100</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/bike2.jpg" alt="Adventure Bike" />
+          <div class="caption">Adventure Pro</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/bike3.jpg" alt="Cruiser Bike" />
+          <div class="caption">City Rider</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/bike4.jpg" alt="Classic Bike" />
+          <div class="caption">Classic 650</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/bike5.jpg" alt="Street Bike" />
+          <div class="caption">Cruiser King</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/bike6.jpg" alt="Racing Bike" />
+          <div class="caption">Street Racer</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/bike7.jpg" alt="Touring Bike" />
+          <div class="caption">Touring Elite</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/bike8.jpg" alt="Super Bike" />
+          <div class="caption">Super Bike ZX</div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/bike9.jpg" alt="Electric Bike" />
+          <div class="caption">Electric Future</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Velocity Bikes | College Project</p>
+    </footer>
+  </body>
+</html>
